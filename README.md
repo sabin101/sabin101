@@ -27,8 +27,7 @@ I'm a data-focused student interested in analytics, business insights, and build
 * Data Visualization
 
 ## 📫 Contact
-
-* LinkedIn: www.linkedin.com/in/sabin-khatiwada-9b3643231
+sabinkhatiwada163@gmail.com
 
 
 
